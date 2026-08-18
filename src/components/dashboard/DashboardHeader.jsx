@@ -1,5 +1,5 @@
 import React from 'react';
-import { Search, ChevronDown, Bell, Command, CheckCircle2 } from 'lucide-react';
+import { Search, ChevronDown, Bell, Command } from 'lucide-react';
 import { MOCK_WORKSPACE } from '../../data/mockDashboardData';
 
 /**

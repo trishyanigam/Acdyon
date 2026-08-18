@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MOCK_COMMANDS } from '../../data/mockDashboardData';
-import { Search, Command, CheckCircle2, Terminal, ArrowRight } from 'lucide-react';
+import { Search, Command, CheckCircle2 } from 'lucide-react';
 
 /**
  * DevFlow Command Palette & Velocity Showcase
