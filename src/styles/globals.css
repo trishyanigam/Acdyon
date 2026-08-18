@@ -68,6 +68,15 @@ html, body {
   background: #334155;
 }
 
+/* Utility for smooth mobile scrollable tabs without ugly scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 /* Reduced Motion Respect */
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after {
@@ -77,3 +86,5 @@ html, body {
     scroll-behavior: auto !important;
   }
 }
+
+
